@@ -19,3 +19,4 @@ RG3: Le prix et quantité sont positifs
 // feat2: Archiver un produit
 // feat3: Lister les produits non archivés ou archivés
 saveProduct();
+archiverProduit ();
